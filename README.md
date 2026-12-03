@@ -9,4 +9,4 @@
 ## 遊び方
 
 - Windows 版: [Releases](https://github.com/school-kawashima-naoya/ChaosJack/releases) の `ChaosJack_Windows.zip` を展開し、`ChaosJack.exe` を起動してください。
-- Unity: このリポジトリを Unity 6000.3.10f1 で開き、`Assets/Scenes/Boot.unity` を開いて再生してください。
+- Unity: このリポジトリを Unity 6000.3.10f1 で開き、メニューの「ChaosJack > Game Launcher」で「ゲームを起動」を押してください。
