@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f71094f7fbc01424f8541e207777ff4b, type: 3}
+  m_Name: InfiniteDealerPlayer
+  m_EditorClassIdentifier: Scripts::GameUnity.Blackjack.Player.InfiniteActionDealerPlayer
+  displayName: Infinite Dealer
+  sprite: {fileID: 21300000, guid: a05b5d10216c2314d86a73366eed06a9, type: 3}
+  initCards: []
+  chip:
+    amount: 99999

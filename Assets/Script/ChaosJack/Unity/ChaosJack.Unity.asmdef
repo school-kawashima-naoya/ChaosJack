@@ -1,0 +1,23 @@
+{
+    "name": "ChaosJack.Unity",
+    "rootNamespace": "ChaosJack.Unity",
+    "references": [
+        "GUID:5f8a2caded9c42c79dd38c84d0819a7a",
+        "GUID:8bf98f90822a4d68bae3b7579b6a613f",
+        "GUID:6f19e5e7b1684904bad00099140c415b",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:029c1c1b674aaae47a6841a0b89ad80e",
+        "GUID:77221876cc6b8244180b96e320b1bcd4",
+        "GUID:88be65f96b86746888c927a5c8ff3534",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

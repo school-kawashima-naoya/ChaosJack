@@ -1,0 +1,9 @@
+Audio in this folder
+
+- SE/Card, SE/Chip: "Casino Audio" by Kenney (www.kenney.nl), CC0 1.0
+  https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips
+- SE/UI/*.ogg: "Interface Sounds" by Kenney (www.kenney.nl), CC0 1.0
+  https://opengameart.org/content/interface-sounds
+- SE/UI/rollover2.wav: "UI SFX Set" by Kenney (www.kenney.nl), CC0 1.0
+  https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks
+- BGM, Jingle, SE/UI/se_turn.wav, SE/UI/se_whoosh.wav, SE/UI/se_blackjack.wav: made for ChaosJack (synthesized)

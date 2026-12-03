@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a9d5e7c1b204f6898e2d4a6c0b17f35, type: 3}
+  m_Name: GameSetting
+  m_EditorClassIdentifier: ChaosJack.Unity::ChaosJack.Unity.GameSettingData
+  bootSceneName: BootScene
+  loadingSceneName: LoadingScene
+  blackjackSceneName: GameBlackjackScene
+  initPlayers:
+  - {fileID: 11400000, guid: 0c062323bce83944d9a65b3a121f9aeb, type: 2}
+  selectableDealerPlayers:
+  - {fileID: 11400000, guid: 00a9bf567c1dd224dad9cfb6c8899c09, type: 2}
+  - {fileID: 11400000, guid: 0eb1d6f871271d7449c6611ace1a57d0, type: 2}
+  - {fileID: 11400000, guid: 3e2d12622560b9849a39e6befcd8b756, type: 2}
+  selectableCardDecks:
+  - {fileID: 11400000, guid: bf621a1bb429c6743899799f2c2ec8e9, type: 2}
+  - {fileID: 11400000, guid: 3f6ffef78ec3fc64585095b8ca1a4c3e, type: 2}
+  gameRule: {fileID: 11400000, guid: 05e439fd4ab1477397411ae03fa6af83, type: 2}

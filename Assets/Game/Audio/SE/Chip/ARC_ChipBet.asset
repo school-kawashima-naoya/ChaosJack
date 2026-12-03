@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-8200807099317879502
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: chips-handle-3
+  m_AudioClip: {fileID: 8300000, guid: 22f1fde9b0167784eab1ba19a39f802a, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-7603715334306646307
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: chips-handle-2
+  m_AudioClip: {fileID: 8300000, guid: 26be14f3b02e92f4292886fc321dce5d, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &1805906148649250474
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: chips-stack-2
+  m_AudioClip: {fileID: 8300000, guid: 91d67e53f3d046347915ee0e68bf86c9, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &3626213407057653234
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: chips-stack-3
+  m_AudioClip: {fileID: 8300000, guid: 016c28b402942f1448ce5cf38927af2f, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ARC_ChipBet
+  m_Volume: 0
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 0
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: -3, y: 0}
+  m_PitchRandomizationRange: {x: -120, y: 120}
+  m_AutomaticTriggerTimeRandomizationRange: {x: 0, y: 0}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: 6733198445857786198}
+  - {fileID: 1805906148649250474}
+  - {fileID: 3626213407057653234}
+  - {fileID: 7652957809774356415}
+  - {fileID: -7603715334306646307}
+  - {fileID: -8200807099317879502}
+  m_AvoidRepeatingLast: 1
+  m_PlaybackMode: 2
+  m_TriggerMode: 1
+  m_AutomaticTriggerMode: 1
+  m_LoopMode: 2
+  m_VolumeRandomizationEnabled: 1
+  m_PitchRandomizationEnabled: 1
+  m_AutomaticTriggerTimeRandomizationEnabled: 0
+  m_LoopCountRandomizationEnabled: 0
+--- !u!1233149941 &6733198445857786198
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: chips-stack-1
+  m_AudioClip: {fileID: 8300000, guid: 85c2bcc8712f7e24abb5a83ada3447c6, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &7652957809774356415
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: chips-handle-1
+  m_AudioClip: {fileID: 8300000, guid: 25d7ff9a8174d1743940ad0fa4582d81, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
